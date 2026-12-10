@@ -1,25 +1,12 @@
-/*
-  Специально для светлой темы при наличии класса.
-  Здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
-*/
 
 :root.theme-light {
   --bg-color: #fff1f7;
   --text-color: #353430;
   --accent-color: #ff8dcb;
-  --title-color: #ffc2e6;
-  --title-decor-color: #353430;
-  --section-heading-color: #353430;
-  --border-color: #353430;
-  --button-hover-border: rgb(50 49 45 / 0.4);
+  --bg-image: url('./images/bg-light.png');
 }
 
-.theme-light .page {
-  background-image: url(../images/cover-image-light.png);
-}
-
-.theme-light .rec-indicator {
+.theme-light .header__rec {
   display: none;
 }
 
@@ -28,18 +15,10 @@
     --bg-color: #fff1f7;
     --text-color: #353430;
     --accent-color: #ff8dcb;
-    --title-color: #ffc2e6;
-    --title-decor-color: #353430;
-    --section-heading-color: #353430;
-    --border-color: #353430;
-    --button-hover-border: rgb(50 49 45 / 0.4);
+    --bg-image: url('./images/bg-light.png');
   }
 
-  .page {
-    background-image: url(../images/cover-image-light.png);
-  }
-
-  .rec-indicator {
+  .header__rec {
     display: none;
   }
 }
