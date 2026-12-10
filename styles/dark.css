@@ -1,24 +1,22 @@
 /*
-  Специально для тёмной темы при наличии класса,
-  здесь окажутся стили, которые нужно переопределить принудительно,
-  переключая тему
+  Настройка тёмной темы при наличии класса .theme-dark
+  или в случае предпочтения тёмной схемы
 */
 
 :root.theme-dark {
+  /* Переопределение переменных для тёмной темы */
   --bg-color: #000028;
-  --text-color: #f1b2ce;
+  --text-color: #f1f1f1;
   --accent-color: #ff0070;
-  --title-color: #db00ff;
-  --title-decor-color: #000028;
-  --section-heading-color: #ff0070;
-  --border-color: #ff0070;
-  --button-hover-border: rgb(255 0 112 / 0.4);
+  --bg-image: url('./images/bg-dark.png');
 }
 
-.theme-dark .page {
-  background-image: url(../images/cover-image-dark.png);
-}
-
-.theme-dark .rec-indicator {
-  display: block;
+/* Медиавыражение для системных преференций тёмного режима */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #000028;
+    --text-color: #f1f1f1;
+    --accent-color: #ff0070;
+    --bg-image: url('./images/bg-dark.png');
+  }
 }
